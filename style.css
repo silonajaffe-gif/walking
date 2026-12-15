@@ -1,1 +1,109 @@
-:root{--ink:#153354;--blue:#2367b1;--pale:#eaf4ff;--line:#d9e7f5}body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}.navbar-brand{font-weight:800;color:var(--ink)}.navbar-brand img{object-fit:contain}.nav-link{color:var(--ink)}.nav-link:hover,.nav-link.active{color:var(--blue)!important}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:var(--blue)}.blue-dot{color:var(--blue)}.hero-image{width:100%;height:min(64vh,520px);object-fit:cover;border-radius:1.4rem;box-shadow:0 18px 45px #173b5e20}.blue-band{background:var(--pale);color:var(--blue)}.page-intro{background:linear-gradient(120deg,#f4f9ff,#fff)}.journal-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:1rem}.journal-card{border:1px solid var(--line);border-radius:1.2rem;overflow:hidden;box-shadow:0 8px 24px #1533540b}.journal-card .card-body{padding:1.35rem}.day-label{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.78rem}.tips-image{width:min(100%,560px);border-radius:1rem;box-shadow:0 14px 40px #15335416}.source-link{color:var(--blue)}.missing-entry{min-height:190px;border:2px dashed #adc9e6;border-radius:1rem;background:#f7fbff;display:grid;place-items:center;text-align:center;padding:1.5rem;color:#486783}.navbar{background:#fff!important}
+/* Colors and page defaults */
+:root {
+  --blue: #2367b1;
+  --dark-blue: #153354;
+  --light-blue: #eaf4ff;
+  --border-blue: #d9e7f5;
+}
+
+body {
+  background: #ffffff;
+  color: var(--dark-blue);
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+  background: #ffffff;
+}
+
+.navbar-brand {
+  align-items: center;
+  color: var(--dark-blue);
+  display: flex;
+  font-weight: bold;
+  gap: 10px;
+}
+
+.navbar-brand img {
+  object-fit: contain;
+}
+
+.nav-link {
+  color: var(--dark-blue);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--blue);
+}
+
+/* Page layout */
+.home-page,
+.page-content {
+  padding-bottom: 48px;
+  padding-top: 48px;
+}
+
+h1,
+h2 {
+  color: var(--dark-blue);
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+.intro-text {
+  font-size: 1.25rem;
+}
+
+/* Images */
+.hero-image {
+  border-radius: 20px;
+  display: block;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.journal-list,
+.takeaway-content {
+  row-gap: 24px;
+}
+
+.journal-card {
+  border: 1px solid var(--border-blue);
+  border-radius: 16px;
+  height: 100%;
+  overflow: hidden;
+}
+
+.journal-image {
+  aspect-ratio: 4 / 3;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.journal-card .card-body {
+  padding: 20px;
+}
+
+.tips-image {
+  border-radius: 12px;
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+a {
+  color: var(--blue);
+}
