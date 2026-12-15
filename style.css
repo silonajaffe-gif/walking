@@ -1,14 +1,7 @@
-/* Colors and page defaults */
-:root {
-  --blue: #2367b1;
-  --dark-blue: #153354;
-  --light-blue: #eaf4ff;
-  --border-blue: #d9e7f5;
-}
-
+/* Page defaults */
 body {
   background: #ffffff;
-  color: var(--dark-blue);
+  color: #153354;
   font-family: Arial, sans-serif;
 }
 
@@ -19,7 +12,7 @@ body {
 
 .navbar-brand {
   align-items: center;
-  color: var(--dark-blue);
+  color: #153354;
   display: flex;
   font-weight: bold;
   gap: 10px;
@@ -30,12 +23,12 @@ body {
 }
 
 .nav-link {
-  color: var(--dark-blue);
+  color: #153354;
 }
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--blue);
+  color: #2367b1;
 }
 
 /* Page layout */
@@ -47,7 +40,7 @@ body {
 
 h1,
 h2 {
-  color: var(--dark-blue);
+  color: #153354;
   font-weight: bold;
 }
 
@@ -80,7 +73,7 @@ h2 {
 }
 
 .journal-card {
-  border: 1px solid var(--border-blue);
+  border: 1px solid #d9e7f5;
   border-radius: 16px;
   height: 100%;
   overflow: hidden;
@@ -105,5 +98,5 @@ h2 {
 }
 
 a {
-  color: var(--blue);
+  color: #2367b1;
 }
