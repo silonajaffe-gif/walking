@@ -1,18 +1,19 @@
 /* Page defaults */
 body {
-  background: hsla(44, 66%, 93%, 0.561);
-  color: #153354;
+  background: #fff4f8;
+  color: #4d293b;
   font-family: Arial, sans-serif;
 }
 
 /* Navigation */
 .navbar {
-  background: #ffffff;
+  background: #fff0f6;
+  border-color: #e8b8cf !important;
 }
 
 .navbar-brand {
   align-items: center;
-  color: #153354;
+  color: #6f294b;
   display: flex;
   font-weight: bold;
   gap: 10px;
@@ -23,12 +24,12 @@ body {
 }
 
 .nav-link {
-  color: #153354;
+  color: #6f294b;
 }
 
 .nav-link:hover,
 .nav-link.active {
-  color: #2367b1;
+  color: #b83270;
 }
 
 /* Page layout */
@@ -40,7 +41,7 @@ body {
 
 h1,
 h2 {
-  color: #153354;
+  color: #7d2851;
   font-weight: bold;
 }
 
@@ -57,8 +58,9 @@ h2 {
   font-size: 1.25rem;
 }
 
-/* Images */
+/* Images and journal cards */
 .hero-image {
+  border: 4px solid #f1c5d8;
   border-radius: 20px;
   display: block;
   height: auto;
@@ -73,16 +75,18 @@ h2 {
 }
 
 .journal-card {
-  border: 1px solid #d9e7f5;
+  background: #fffafd;
+  border: 1px solid #e8b8cf;
   border-radius: 16px;
   height: 100%;
   overflow: hidden;
 }
 
 .journal-image {
-  aspect-ratio: 4 / 3;
+  border: 2px solid #f3d2e0;
+  border-radius: 10px;
   display: block;
-  object-fit: cover;
+  height: auto;
   width: 100%;
 }
 
@@ -90,7 +94,14 @@ h2 {
   padding: 20px;
 }
 
+.journal-caption {
+  color: #543043;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
 .tips-image {
+  border: 3px solid #f1c5d8;
   border-radius: 12px;
   display: block;
   height: auto;
@@ -98,5 +109,5 @@ h2 {
 }
 
 a {
-  color: #2367b1;
+  color: #b83270;
 }
